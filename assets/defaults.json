@@ -1,0 +1,9 @@
+{
+  "max_width": 100, "max_height": 100, "target_pct": 19.5, "limit_pct": 20,
+  "copper_width": 0.15, "copper_gap": 0.15, "gold_width": 0.15, "gold_gap": 0.15,
+  "silk_width": 0.15, "silk_opening": 0.15, "pattern_copper": 0.25, "pattern_opening": 0.30,
+  "edge": 0.35, "silk_edge": 0.15, "art_gap": 0.20, "min_drill": 0.5, "web": 0.5,
+  "min_piece_mm2": 0.025, "pattern_piece_mm2": 0.08, "margin": 0.015,
+  "simplify": 0.012, "ppm": 40,
+  "palette": {"outside":"#202328","mask":"#8b0f1b","covered":"#a31823","gold":"#e2b44c","silk":"#fffcf1"}
+}

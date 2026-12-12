@@ -1,0 +1,13 @@
+{
+  "board": {"long_mm": 60, "radius": 3, "holes": []},
+  "front": {
+    "image": "art.png",
+    "regions": [
+      {"name":"焦点","material":"gold","priority":1,"required":true,"review":true,
+       "select":{"method":"sample","at":[0.55,0.55],"delta":10,"roi":[0.53,0.53,0.57,0.57]}},
+      {"name":"亮面","material":"silk","required":true,
+       "select":{"method":"sample","at":[0.25,0.5],"delta":10}}
+    ]
+  },
+  "back":{"patterns":[{"kind":"rings","width":0.5,"pitch":3}]}
+}

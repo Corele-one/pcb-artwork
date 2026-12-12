@@ -1,0 +1,8 @@
+gerbonara==1.6.3
+klayout==0.30.14
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+scikit-image==0.26.0
+scipy==1.18.1
+shapely==2.2.0

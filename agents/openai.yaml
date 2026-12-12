@@ -1,0 +1,3 @@
+interface:
+  display_name: "PCB Artwork"
+  short_description: "从参考图制作装饰性双面 PCB，分区配材、回读验算并交付 Gerber"
