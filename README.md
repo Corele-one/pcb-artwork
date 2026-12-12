@@ -4,12 +4,12 @@
 
 ## 双面主题设计
 
-从表情和动作提炼主题，在正面保留人物特征，背面以棒球缝线、球场内野和短句回应。下图均为实际 Gerber 回读，背面按实物正视展示。点击图片查看高清细节。
+从表情和动作提炼主题，在正面保留人物特征，背面以棒球缝线、球场内野和短句回应。左列为《钻石王牌》原始截图，中、右两列为实际 Gerber 回读，背面按实物正视展示。点击图片查看高清细节。
 
-| 正面 | 背面 |
-| --- | --- |
-| [![红油笑容](examples/red.png)](examples/red.png) | [![红油背面](examples/red-back.png)](examples/red-back.png) |
-| [![蓝油回望](examples/blue.png)](examples/blue.png) | [![蓝油背面](examples/blue-back.png)](examples/blue-back.png) |
+| 制作前原图 | 正面 | 背面 |
+| --- | --- | --- |
+| [![笑容原图](examples/red-original.png)](examples/red-original.png) | [![红油笑容](examples/red.png)](examples/red.png) | [![红油背面](examples/red-back.png)](examples/red-back.png) |
+| [![回望原图](examples/blue-original.jpg)](examples/blue-original.jpg) | [![蓝油回望](examples/blue.png)](examples/blue.png) | [![蓝油背面](examples/blue-back.png)](examples/blue-back.png) |
 
 - **PLAY BALL** · 红油，100 × 81.60 mm。镜框与笑眼用负空间勾勒，发梢与衣袖用阻焊下覆铜提亮。背面的短句呼应比赛中的轻松与乐观。
 - **ONE MORE PITCH** · 蓝油，100 × 56.26 mm。白丝印沿牙齿弧线收束，深蓝咬合线强调紧绷的表情。背面以“一次专注一球”回应坚持训练的主题。
@@ -43,4 +43,4 @@ uv pip install --python "$V/bin/python" -r "$S/requirements.txt"
 
 ## 许可
 
-Skill 代码与文档采用 [MIT](LICENSE) 许可。examples 中的渲染图仅展示工作流，原作及角色权利归各自权利人，示例图片不在 MIT 授权范围内。
+Skill 代码与文档采用 [MIT](LICENSE) 许可。examples 中的原始截图及渲染图仅展示工作流，原作及角色权利归各自权利人，示例图片不在 MIT 授权范围内。
