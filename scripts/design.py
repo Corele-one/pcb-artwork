@@ -221,7 +221,7 @@ def audit_side(sc, actual, board, side, r, data):
             old.difference(g).area > 1e-7 or (k != "copper" and g.difference(old).area > 1e-7)
         ):
             errors.append(side + " changed existing " + k)
-    added = cu.difference(sc["base_cu"])
+    added = snap(cu).difference(sc["base_cu"])
     info["pattern_mm2"] = added.area
     if added.symmetric_difference(sc["pattern"]).area > 1e-7 or added.intersection(op).area > 1e-9:
         errors.append(side + " pattern geometry/opening")
